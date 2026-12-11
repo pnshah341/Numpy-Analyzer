@@ -120,53 +120,30 @@ The following screenshots are captured from the NumPy Analyzer program and show 
 
 ### 1. Welcome Menu & 2D Array Creation
 
-<p align="center">
-  <img src="screenshots/01-array-creation.jpg" alt="Welcome menu and 2D array creation" width="850">
-</p>
 
 ### 2. Indexing & Slicing
 
-<p align="center">
-  <img src="screenshots/02-indexing-slicing.jpg" alt="Array slicing output" width="850">
-</p>
 
 ### 3. Mathematical Operations – Addition
 
-<p align="center">
-  <img src="screenshots/03-mathematical-operations.jpg" alt="Array addition output" width="850">
-</p>
 
 ### 4. Combine Arrays
 
-<p align="center">
-  <img src="screenshots/04-combine-arrays.jpg" alt="Combined array output" width="850">
-</p>
+
 
 ### 5. Search, Sort & Filter
 
-<p align="center">
-  <img src="screenshots/05-search-sort-filter.jpg" alt="Array sorting output" width="850">
-</p>
+
 
 ### 6. Aggregate & Statistical Operations
 
-<p align="center">
-  <img src="screenshots/06-statistics-menu.jpg" alt="Aggregate and statistics menu" width="850">
-</p>
 
 ### 7. Mean Calculation Result
 
-<p align="center">
-  <img src="screenshots/07-mean-result.jpg" alt="Mean calculation result" width="850">
-</p>
 
 ### 8. Exit Screen
 
-<p align="center">
-  <img src="screenshots/08-exit-screen.jpg" alt="NumPy Analyzer exit screen" width="850">
-</p>
 
----
 
 ## 📐 Assumptions & Notes
 
